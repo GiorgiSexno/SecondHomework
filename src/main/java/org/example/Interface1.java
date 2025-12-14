@@ -1,0 +1,6 @@
+package org.example;
+
+public interface Interface1 {
+    void printName();
+    void printLastName();
+}
